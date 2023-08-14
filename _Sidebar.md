@@ -4,6 +4,6 @@
 
 ## Database Design
 - [[Database Build Plan]]
-- [[Entity-Relationship Diagram]]
+- [[Entity Relationship Diagram]]
 
 ## Database Implementation
