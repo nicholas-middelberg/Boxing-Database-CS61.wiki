@@ -3,7 +3,7 @@
 - [[Home]]
 
 ## Database Design
--[[Database Build Plan]]
--[[Entity-Relationship Diagram]]
+- [[Database Build Plan]]
+- [[Entity-Relationship Diagram]]
 
 ## Database Implementation
