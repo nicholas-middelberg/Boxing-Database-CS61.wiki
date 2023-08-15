@@ -10,3 +10,4 @@
 - [[Data Cleaning]]
 - [[Database Construction]]
 - [[Data Importation]]
+- [[Sample Query]]
