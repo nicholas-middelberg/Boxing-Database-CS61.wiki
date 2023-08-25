@@ -12,5 +12,10 @@ The data was then inserted into their respective tables with an SQL script found
 - data was pulled from fights_all to fill fight table
 - winner_fighterID was updated using op_winner column, which had either "op_1", "op_2", or "draw" listed
 
+Originally, when the data was imported using the Table Data Import Wizard, not all of the data was imported. MySQLWorkbench would not return any errors, so testing was done manually on the csv files. Since some rows were deleted from the pandas dataframe in the data cleaning process, the indices assigned automatically by pandas were out of order. To reassign the indices in order and make it easier to see which rows were not being imported into MySQL, the statement df = df.reset_index(drop=True) was used, where df was given the respective dataframe name. Then some of the rows not imported were manually looked at, where it became apparent that those rows had missing values in some columns. This caused those rows to not be imported by the Import Wizard. Using the statement df = df.fillna('NULL'), those missing values were replaced with the string 'NULL', which could be read as an SQLkeyword in the ImportWizard. 
+
+After this fix the fights table was fully imported, but the fighters table still only imported 368 lines out of 1917. To find the problem, a file test.csv was created in python, and the next 100 lines from where the importation had stopped were pasted into test.csv. This was then  imported with the ImportWizard. The following error was thrown: 'Unhandled exception: 'ascii' codec can't decode byte 0xc3 in position 5559: ordinal not in range(128)'. Thus, the same process was repeated with smaller increments of rows (think binary search) until the problematic row was found in a group of 10 rows. One of the fighters' names had a character that could not be read by the Import Wizard, 'í', so this was fixed manually for two fighters using a text editor. Afterwards, the fighters table was able to be fully imported.
+
+
 
 
