@@ -11,3 +11,5 @@
 - [[Database Construction]]
 - [[Data Importation]]
 - [[Sample Query]]
+
+## Predictive Modeling of Boxing Data
