@@ -16,6 +16,8 @@ Originally, when the data was imported using the Table Data Import Wizard, not a
 
 After this fix the fights table was fully imported, but the fighters table still only imported 368 lines out of 1917. To find the problem, a file test.csv was created in python, and the next 100 lines from where the importation had stopped were pasted into test.csv. This was then  imported with the ImportWizard. The following error was thrown: 'Unhandled exception: 'ascii' codec can't decode byte 0xc3 in position 5559: ordinal not in range(128)'. Thus, the same process was repeated with smaller increments of rows (think binary search) until the problematic row was found in a group of 10 rows. One of the fighters' names had a character that could not be read by the Import Wizard, 'í', so this was fixed manually for two fighters using a text editor. Afterwards, the fighters table was able to be fully imported.
 
+- Duplicate fighters removed: Al Mccoy, Edwin Rodriguez, Ricardo Lopez (1915 left). There were two fighters listed under the same name for each of these instances, and coincidentally, for each duplicated name one fighter was missing information. Thus those fighters missing information were deleted.
+
 
 
 
