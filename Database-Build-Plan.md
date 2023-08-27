@@ -9,6 +9,6 @@ The construction of the database will take place in 4 steps:
 * delete fights where one or both fighters do not exist in the fighters table
 
 2. Convert the ERD into a database schema using the forward engineer tool in MySQL Workbench.
-3. Import the csvs containing cleaned data into the database.
-4. Use SELECT statements to insert the values from the imported tables into their respective tables as dictated by the schema. The order in which this is done follows foreign key constraints.
+3. Import the csvs containing cleaned data into the database using the Data Import Wizard.
+4. Use SELECT statements to insert the values from the imported tables into their respective tables as dictated by the schema. In order to satisfy foreign key constraints, the tables are filled in the following order: country, stance, fighter, fighter_record, win_type, fight.
 
