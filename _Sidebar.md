@@ -10,6 +10,6 @@
 - [[Data Cleaning]]
 - [[Database Construction]]
 - [[Data Importation]]
-- [[Sample Query]]
+- [[Sample Query 1]]
 
 ## Predictive Modeling of Boxing Data
