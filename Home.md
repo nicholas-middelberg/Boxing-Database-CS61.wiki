@@ -6,10 +6,10 @@ Data was cleaned in python using the pandas library and imported into MySQL.
 
 A database was then created in MySQL to represent this data to answer the following example questions:
 
-1. Is there a relationship between fighter stats like height:reach ratio, knockout percentage, stance, country and a fighters' win rate?
-2. What about knockout percentage and country (different boxing styles)
-3. Do certain fighters have a tendency to win/lose by certain decisions, ie KO,TKO, unanimous decision, and in which round? How does this change based on opponent?
-4. How does weight difference, age, and record affect a bout decision
+1. [Sample Query 1](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-1): Is there a relationship between fighter stats like height:reach ratio, knockout percentage, stance, country and a fighters' win rate?
+2. [Sample Query 2](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-2): What about knockout percentage and country (different boxing styles)
+3. [Sample Query 3](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-3): Do certain fighters have a tendency to win/lose by certain decisions, ie KO,TKO, unanimous decision, and in which round? How does this change based on opponent?
+4. [Sample Query 4](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-4): How does weight difference, age, and record affect a bout decision
 
 Finally, a local connection was established between the MySQL database and MindsDB, and models were trained on the database to showcase an alternative method of answering the above 4 questions.
 
