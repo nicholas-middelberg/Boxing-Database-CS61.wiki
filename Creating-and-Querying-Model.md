@@ -2,10 +2,10 @@
 
 For predictive modeling designed to answer the 4 sample queries see the following pages:
 
-- Sample Query 1
-- Sample Query 2
-- Sample Query 3
-- Sample Query 4
+- [Sample Query 1](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-1)
+- [Sample Query 2](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-2)
+- [Sample Query 3](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-3)
+- [Sample Query 4](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-4)
 
 For the SQL file containing SELECT statements used to view data in MySQL and generate models, go [here](https://github.com/nicholas-middelberg/Boxing-Database-CS61/blob/main/boxingdb_sample_queries.sql).
 
