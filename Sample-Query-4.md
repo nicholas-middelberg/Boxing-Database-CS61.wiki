@@ -226,3 +226,5 @@ AND i2_reach = 178
 
 ### Interpretation
 The first query using stats from a fight listed in the database between Canelo (Saul Alvarez) and GGG (Gennady Golovkin) returned GGG as the winner, when in fact Canelo won. However, this is maybe understandable, since in their first fight was a draw and the one in question was a majority decision, meaning that both fighters were very evenly matched. When removing some of the unintuitive stats that were provided by the original data but have little documentation, the model predicts a draw, which is very close to the actual outcome. It seems reasonable that the model might fail on a close fight, but what about one that was not close? To answer this question a recent 2023 fight between Terence Crawford and Errol Spence Jr was used. This fight was not in the database and Crawford dominated the entire fight to win by KO in the 9th round. The model predicted Crawford to win, which aligned with the actual outcome. 
+
+[Key Takeaways From Modeling](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Key-Takeaways-From-Modeling)
