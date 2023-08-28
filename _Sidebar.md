@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 - [[Home]]
 
@@ -14,3 +14,4 @@
 
 ## Predictive Modeling of Boxing Data
 - [[Research on ML Models]]
+- [[Installing MindsDB Locally]]
