@@ -1,1 +1,5 @@
-dsf
+## Caveats
+It is important to understand here that using the model to answer the queries is not completely accurate. The model is fairly unconfident, most likely due to a lack of data, and just looking at singular examples as was done in the Sample Queries does not consider how certain values are related. Furthermore, to actually see a trend, one would have to test large amounts of data. Using a predictive model to answer the questions posed in the Sample Queries was done as an experiment, but statistical models would most likely provide more satisfactory answers.
+
+## Next steps
+It would be interesting to incorporate some statistics into the analysis to verify relationships between variables, and to ensure that the data does not introduce biases by being skewed towards certain values, which in turn skews the models. Additionally, adding more data to train the models would likely make them more accurate. Finally, it would help to better understand the nuances of the model by exploring customization options in MindsDB, which could potentially fix some accuracy problems. Using MindsDB in this project was rewarding because it introduced me to a completely new way of visualizing the data, though it did come with its own issues.
