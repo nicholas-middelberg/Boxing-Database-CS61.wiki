@@ -7,7 +7,7 @@ For predictive modeling designed to answer the 4 sample queries see the followin
 - Sample Query 3
 - Sample Query 4
 
-For the SQL file containing SELECT statements used to view data in MySQL and generate models, go 
+For the SQL file containing SELECT statements used to view data in MySQL and generate models, go [here](https://github.com/nicholas-middelberg/Boxing-Database-CS61/blob/main/boxingdb_sample_queries.sql).
 
 #### Sample Model Generation
 <img width="1104" alt="Screenshot 2023-08-27 at 1 09 07 AM" src="https://github.com/nicholas-middelberg/Boxing-Database-CS61/assets/102709066/d5d8f411-b22f-4118-b82a-9e6f583f6bf5">
