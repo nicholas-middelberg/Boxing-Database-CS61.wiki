@@ -1,5 +1,5 @@
 ## Question
-Is there a relationship between knockout percentage and country (different boxing styles)
+Is there a relationship between knockout percentage and country (different boxing styles)?
 
 
 ## SQL Query
@@ -20,7 +20,6 @@ The average of the ko_rate was taken for each country to determine if a country'
 
 
 ### Interpretation
-Given the output, it appears that certain countries do have a much higher average ko_rate than others, even with relatively high amounts of fights for the fighters. For example, many Mexican-style fighters are known for being very aggressive and always pushing forward, which might explain a higher average ko rate. However, it is hard to conclude concretely whether style really affects ko_rate from the query. Other factors such as size play a factor, and a fighter from a certain country might not actually use the style that country is known for. It might be interesting to see the duration of fights given fighters from a certain country as a supplemental query, since some styles are known to wait back and fight more technically while others push forward quickly.
+Given the output, it appears that certain countries do have a much higher average ko_rate than others, even with relatively high amounts of fights for the fighters. For example, many Mexican-style fighters are known for being very aggressive and always pushing forward, which might explain a higher average ko rate. However, it is hard to conclude concretely whether style really affects ko_rate from the query. Other factors such as size play a factor, and a fighter from a certain country might not actually use the style that country is known for. Furthermore, certain countries have very few total fights since there are not many fighters from there in the database. It might be interesting to see the duration of fights given fighters from a certain country as a supplemental query, since some styles are known to wait back and fight more technically while others push forward quickly.
 
 ## Predictive Model
-A predictive model was not made for this 
