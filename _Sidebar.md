@@ -15,3 +15,4 @@
 ## Predictive Modeling of Boxing Data
 - [[Research on ML Models]]
 - [[Installing MindsDB Locally]]
+- [[Establishing Connection to MySQL server on MindsDB]]
