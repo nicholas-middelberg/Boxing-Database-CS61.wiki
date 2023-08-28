@@ -5,6 +5,11 @@ I came across the application MindsDB in [this article](https://www.infoworld.co
 
 - [MindsDB website](https://docs.mindsdb.com/what-is-mindsdb)
 - [Tutorial Generating Models with MindsDB using PHP and MySQL](https://techsch.com/tutorials/mindsdb-machine-learning-mysql-tables-php)
+- [Recording of Workshop Hosted by MindsDB](https://mindsdb.com/events/hands-on-workshop-effective-machine-learning-inside-your-database)
+
+<img width="1181" alt="Screenshot 2023-08-27 at 1 26 24 AM" src="https://github.com/nicholas-middelberg/Boxing-Database-CS61/assets/102709066/ed1855eb-2b83-4101-bdff-25419972b32e">
+
+
 
 #### Establishing a Connection from MySQL to python
 Python has popular ML libraries such as _sklearn_, and the ability to connect to MySQL databases with libraries like _pymysql_. Thus it would be easy to integrate a predictive model with MySQl and there would be a lot of online support. Although this method is effective and well supported, it would defeat the purpose of having a database, since the data would just be reimported into python.
