@@ -107,3 +107,4 @@ By changing one attribute at a time and using the model to predict the win_rate,
 - Country has no effect on ko rate. This does not appear to be true despite the results. Only one prediction with a different country is shown here but many countries were tested and all had the same problem. This indicates that there is a problem with how the model is interpreting the country data, and perhaps because it is not recognized, the model assigns all country values as "Unknown". This could maybe be fixed by manually forcing the model to use a Categorical Encoder for example, but because of time constraints on the project, this was not done.
 
 Like with the other queries using a model here does not provide definitive answers and statistics would be better suited for this application. However that is not within the scope of the project.
+[Key Takeaways From Modeling](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Key-Takeaways-From-Modeling)
