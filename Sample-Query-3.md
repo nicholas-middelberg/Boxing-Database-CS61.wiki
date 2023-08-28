@@ -21,3 +21,5 @@ The output of the SQL query indicates that certain fighters do have a tendency t
 
 ## Predictive Model
 No predictive model was done for this question since there are only 3 variables, fighter name, win type, and round. Thus, creating and querying a model would not provide very insightful information. It would be much easier to just create distribution for each fighter showing how often they win by each decision. As for how a decision is affected by the opponent, this is better suited for a predictive model since there are many more variables to consider, such as weight, reach advantage, differences in experience and style, etc. but this is essentially the question for [Sample Query 4](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Sample-Query-4), which does have a model.
+
+[Key Takeaways From Modeling](https://github.com/nicholas-middelberg/Boxing-Database-CS61/wiki/Key-Takeaways-From-Modeling)
