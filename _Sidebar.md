@@ -10,7 +10,6 @@
 - [[Data Cleaning]]
 - [[Database Construction]]
 - [[Data Importation]]
-- [[Sample Query 1]]
 
 ## Predictive Modeling of Boxing Data
 - [[Research on ML Models]]
