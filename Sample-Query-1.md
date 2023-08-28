@@ -109,5 +109,3 @@ By changing one attribute at a time and using the model to predict the win_rate,
 - Changing stance to Southpaw marginally increases win_rate, which could be due to the limited number of Southpaw fighters in the database. However, some say that fighting Southpaw can give the fighter an advantage over their opponent, who is used to fighting other Orthodox fighters and will therefore not be able to recognize the same patterns.
 - Changing country of origin has no effect, which is to be expected
 - Changing APE index has very little effect. Changing APE index to 0.5 only changes win rate by 2%, which is unrealistic since most people have an APE index very close to 1.
-
-It is important to understand here that using the model in this way is not completely accurate. The model is fairly unconfident, most likely due to a lack of data, and just looking at singular examples in the above fashion does not consider how certain values are related. Using a predictive model to answer this question was done as an experiment, but statistical models would most likely provide a more satisfactory answer to the question.
